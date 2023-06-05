@@ -63,3 +63,42 @@ Se espera que este hardware e infraestructura sea el que se utilice durante toda
 Miguel Díaz está actualmente en el área de Firmware en Resideo Centro de Diseño, Chihuahua con experiencia en desarrollo de productos por 11 años, de los cuales 7 han sido principalmente en desarrollo de software embebido, en industrias como electrónica de consumo e investigación. 
 Miguel Díaz tiene una maestría en ingeniería mecatrónica del Instituto Tecnológico de México campus Chihuahua, su tesis fue "Auto-Generador de código para sistemas embebidos con aplicaciones residenciales"
 También fue parte del equipo ganador del Hackathon ["Smart Home - Sensors and Analytics Hackathon"](https://www.hackerearth.com/challenges/hackathon/hack-iot/) donde participaron más de 200 equipos de todo el mundo
+
+## Duración
+**Número de horas:** 18 horas
+1. Introducción a conceptos. 2h
+    1. Control de versión
+    1. Entorno de desarrollo
+    1. Compilador
+    1. Depurador
+    1. Integración continua
+1. Editores de texto y Entorno de Desarrollo Integrados. 4hrs
+    1. Editores de texto
+        1. Capacidades
+        1. Limitaciones
+        1. Ejemplos
+    1. Entorno de Desarrollo Integrado
+        1. Capacidades
+        1. Limitaciones
+        1. Ejemplos
+    1. Programa a usar
+        1. Visual Studio Code
+1. Compiladores y depuradores. 6h
+    1. Compiladores
+        1. Compilación vs interpretación
+        1. 4 pasos de la compilación
+    1. Depuradores
+        1. Debug vs printf()
+        1. Usos y limitaciones
+    1. Toolchain
+        1. Cmake, Ninja, etc
+    1. Programas a usar
+        1. Espressif IDF
+1. Integración continua. 6h
+    1. Usos
+        1. Compilación
+        1. Análisis de código
+        1. Lanzamiento
+    1. Ejemplos
+    1. Programa a usar
+        1. GitHub Actions
