@@ -8,17 +8,18 @@ Este módulo se pretende llevar a cabo en 18 horas desde el punto de vista teór
 
 ## Datos importantes del curso
 * **Fecha de inicio:** * TBD
-* **Duración:** 5 semanas
+* **Duración:** 6 semanas
 * **Dedicación:** 3 horas por semana
-* **Horario:** Lunes 17:30-19:00hrs, Miércoles 17:30-19:00hrs
+* **Horario:** TBD
 * **Costo:** Gratuito
 * **Modalidad:** Online vía Teams
 * **Certificación:** IA. Center & SEP
-* **Hardware:** esto es opcional en caso de que quisieran ver algo de la teoría en la práctica, Kit Tarjeta de evaluación y módulos extras dependiendo del componente a utilizar. Este hardware se pretende utilizar en módulos posteriores.
+* **Hardware:** tarjeta de desarrollo a utilizar es indispensable. Herramientas como multímetro y analizador lógico se recomiendan. Este hardware se pretende utilizar en módulos posteriores.
 
 ## Condiciones especiales del curso
-* **Opcional:** Contar con la tarjeta de evaluación sugerida
+* **Opcional:** Contar con la tarjeta de evaluación sugerida y módulos extras dependiendo del componente a utilizar.
 * Cuenta de estudiante de GitHub, gratuita
+* Espressif IDF + Visual Studio Code 
 
 ## Objetivo del curso
 La intención de este curso es dar una base teórica y práctica para que el participante de este curso pueda tener y usar las herramientas de desarrollo de software para los siguientes módulos del track de sistemas embebidos.
