@@ -76,33 +76,31 @@ Durante su experiencia laboral César ha trabajado con distintos tipos de microc
         1. For
 Generar ejemplo guiado por el instructor con los casos de uso para verlos en lenguaje C y en ensamblador. Revisar cómo se puede hacer en Visual Studio Code. Asegurar que se da primero la sesión en conjunto con Herramientas para instalar el IDE.
 
-1. Editores de texto y Entorno de Desarrollo Integrados. 4hrs
-    1. Editores de texto
-        1. Capacidades
-        1. Limitaciones
-        1. Ejemplos
-    1. Entorno de Desarrollo Integrado
-        1. Capacidades
-        1. Limitaciones
-        1. Ejemplos
-    1. Programa a usar
-        1. Visual Studio Code
-1. Compiladores y depuradores. 6h
-    1. Compiladores
-        1. Compilación vs interpretación
-        1. 4 pasos de la compilación
-    1. Depuradores
-        1. Debug vs printf()
-        1. Usos y limitaciones
-    1. Toolchain
-        1. Cmake, Ninja, etc
-    1. Programas a usar
-        1. Espressif IDF
-1. Integración continua. 6h
-    1. Usos
-        1. Compilación
-        1. Análisis de código
-        1. Lanzamiento
-    1. Ejemplos
-    1. Programa a usar
-        1. GitHub Actions
+1. Startup file. 1 hr.
+ 
+1. Mapa de memoria. 3 hr
+    1. Tipos de memoria (Stack, heap, .bss, .txt, .data)
+    1. Archivo .map
+    1. Archivo de configuración de linker (.icf)
+    1. Formas de guardar código/datos en dirección deseada.
+Generar una actividad donde generen una variable o dato en las secciones .txt y .data (instructor puede definir algo más) y que lo identifiquen en los archivos de salida.
+1. Vector de Interrupciones. 2 hrs.
+    1. Definición 
+    1. Mapeo a ROM/RAMs
+Generar ejemplo de cómo ajustar las secciones de ROM y RAM, aplicado para el devkit que se va a utilizar. Ejemplo guiado por instructor, falta definir si es algo que los estudiantes pueden hacer a la par.
+1. Funcion “Main”. 1 hr
+1. Apuntadores. 2hrs
+    1. Variables
+    1. Arreglos
+    1. Strings
+    1. Funciones
+Buscar ejemplos dentro de un proyecto del ESP IDF solo para complementar con lo que ya se vio en el módulo de lenguaje C.
+1. Periféricos. 24 hrs.
+    1. GPIO
+    1. ADC
+    1. DAC
+    1. UART
+    1. Timer/CCP
+    1. RTC 
+Preparar ejemplo de cada uno para la clase
+Preparar una actividad para que la ejecute el estudiante.
