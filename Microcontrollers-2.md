@@ -1,5 +1,3 @@
-# Microcontroladores 2
-
 ## Descripción corta
 El estudiante conocerá sobre los tipos de arquitectura e instrucciones que existen actualmente en los microcontroladores, se familiarizará con los distintos periféricos que un microcontrolador puede contener y aprenderá buenas prácticas para desarrollar un proyecto y realizar la programación del microcontrolador.
 
