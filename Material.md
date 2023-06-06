@@ -3,9 +3,9 @@
 ## Especificación
 https://docs.espressif.com/projects/esp-idf/en/latest/esp32c3/hw-reference/esp32c3/user-guide-devkitm-1.html
 ## Dónde comprar
-Mouser México
+Mouser México 
 https://www.mouser.mx/ProductDetail/Espressif-Systems/ESP32-C3-DevKitM-1?qs=pUKx8fyJudB1sOWbbEnGFw%3D%3D
-Digikey México
+Digikey México 
 https://www.digikey.com.mx/en/products/detail/espressif-systems/ESP32-C3-DEVKITM-1/13684315
 # Display COG (I2C o SPI)
 El LCD debe de tener un Chip On Glass (COG) SSD1306 from Sitronix. Algunos dispositivos recomendados son los que se listan abajo.
@@ -21,6 +21,7 @@ https://articulo.mercadolibre.com.mx/MLM-692550585-display-pantalla-oled-128x64-
  
 ###  Mouser - 128x32
 https://www.mouser.mx/ProductDetail/SparkFun/LCD-17153?qs=zW32dvEIR3vLyFb4xe1JqQ%3D%3D
+https://www.mouser.mx/ProductDetail/DFRobot/DFR0648?qs=vmHwEFxEFR%252BOHULgCJcjJQ%3D%3D
 # EEPROM SPI o I2C
 Cualquiera de la familia Microchip 25LCxxx or 25AAxxx, asegurarse de tener un empaquetado DIP de 8 pins. Algunos dispositivos recomendados son los que se listan abajo.
 ## Dónde comprar
