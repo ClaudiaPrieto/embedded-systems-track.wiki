@@ -1,5 +1,3 @@
-# RTOS 2
-
 ## Descripción corta
 El estudiante deberá de familiarizarse con los conceptos generales de un sistema operativo en tiempo real, así como sus implicaciones dentro de un sistema embebido.
 
