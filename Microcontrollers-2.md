@@ -72,6 +72,7 @@ Durante su experiencia laboral César ha trabajado con distintos tipos de microc
         1. If
         1. While
         1. For
+
 Generar ejemplo guiado por el instructor con los casos de uso para verlos en lenguaje C y en ensamblador. Revisar cómo se puede hacer en Visual Studio Code. Asegurar que se da primero la sesión en conjunto con Herramientas para instalar el IDE.
 
 1. Startup file. 1 hr.
@@ -81,10 +82,12 @@ Generar ejemplo guiado por el instructor con los casos de uso para verlos en len
     1. Archivo .map
     1. Archivo de configuración de linker (.icf)
     1. Formas de guardar código/datos en dirección deseada.
+
 Generar una actividad donde generen una variable o dato en las secciones .txt y .data (instructor puede definir algo más) y que lo identifiquen en los archivos de salida.
 1. Vector de Interrupciones. 2 hrs.
     1. Definición 
     1. Mapeo a ROM/RAMs
+
 Generar ejemplo de cómo ajustar las secciones de ROM y RAM, aplicado para el devkit que se va a utilizar. Ejemplo guiado por instructor, falta definir si es algo que los estudiantes pueden hacer a la par.
 1. Funcion “Main”. 1 hr
 1. Apuntadores. 2hrs
@@ -92,6 +95,7 @@ Generar ejemplo de cómo ajustar las secciones de ROM y RAM, aplicado para el de
     1. Arreglos
     1. Strings
     1. Funciones
+
 Buscar ejemplos dentro de un proyecto del ESP IDF solo para complementar con lo que ya se vio en el módulo de lenguaje C.
 1. Periféricos. 24 hrs.
     1. GPIO
@@ -100,5 +104,6 @@ Buscar ejemplos dentro de un proyecto del ESP IDF solo para complementar con lo 
     1. UART
     1. Timer/CCP
     1. RTC 
+
 Preparar ejemplo de cada uno para la clase
 Preparar una actividad para que la ejecute el estudiante.
