@@ -55,17 +55,20 @@ Certificado en CSSLP (Certified Secure Software Lifecycle Professional) desde 20
 **Auxiliar:** MI César Rodríguez Esqueda
 
 # Duración
+20 horas.
+
+# Temario
 
 1. Introducción al lenguaje C, paradigma y sintaxis. 12hrs
- 1. Tipo de datos primitivos y derivados (enum, struct, union y typedef).
- 2. Modificadores de tipo: signed, unsigned, const, register, volatile y static)
- 3. Operadores 
- 4. Estructuras de control: decisión (if/else, switch) y ciclos (while, for).
- 5. Funciones y macros.
- 6. Arreglos. Estructuras. Arreglos de estructuras. Uniones.
- 7. Apuntadores. Variables. Estructuras. Funciones.
- 8. Librerías estándar
+> 1. Tipo de datos primitivos y derivados (enum, struct, union y typedef).
+> 2. Modificadores de tipo: signed, unsigned, const, register, volatile y static)
+> 3. Operadores 
+> 4. Estructuras de control: decisión (if/else, switch) y ciclos (while, for).
+> 5. Funciones y macros.
+> 6. Arreglos. Estructuras. Arreglos de estructuras. Uniones.
+> 7. Apuntadores. Variables. Estructuras. Funciones.
+> 8. Librerías estándar
 2. Compiladores y optimización. 4hrs
- 1. Etapas en el proceso de compilación
- 2. Diferencias entre la programación en lenguaje C para computadoras de propósito general y computadoras para sistemas embebidos.
+> 1. Etapas en el proceso de compilación
+> 2. Diferencias entre la programación en lenguaje C para computadoras de propósito general y computadoras para sistemas embebidos.
 3. Manejo de memoria y vulnerabilidades. 4hrs
