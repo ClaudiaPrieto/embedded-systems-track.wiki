@@ -59,3 +59,25 @@ También fue parte del equipo ganador del Hackathon ["Smart Home - Sensors and A
 Certificado en CSSLP (Certified Secure Software Lifecycle Professional) desde 2020, siendo el primer ingeniero especializado en ciber seguridad en el Centro de Diseño de Resideo.
 
 **Auxiliar:** MI César Rodríguez Esqueda
+
+## Duración
+20 horas aproximadamente
+
+## Temario
+1. Básicos de arquitectura de computadoras - 5 hrs teoría, 3 hrss de ver un ejemplo práctico
+   1. Diferencias entre microcontroladores y microprocesadores 0.5 hrs
+   2. Arquitecturas CISC y RISC. 1 hr
+   3. Registros básicos de un CPU. 0.5 hrs
+   4. Organización y tipos de memorias. 1 hr
+   5. Ciclo de una instrucción. Pipeline. Tipos de instrucciones. 1 hr
+   6. Manejo de interrupciones, teoría. 1 hr
+   7. Manejo de interrupciones, ejemplo. 3 hrs
+2. Conjunto de instrucciones - 3 hrs teoría, 3 hrs ejemplo práctico
+   1. Direccionamiento de memoria
+   2. Transferencia de datos, operaciones lógicas, aritméticas
+   3. Branch, jump, call
+   4. Ejemplo de disassembly
+3. IDE y estructura de proyecto - 4.5 hrs
+   1. Archivos c y h. Enfoque en cómo nos ayuda a organizar los diferentes módulos. 1.5 hrs
+   2. Mejores prácticas para proyectos y ejemplo en el microcontrolador a usar. 3 hrs
+ 
