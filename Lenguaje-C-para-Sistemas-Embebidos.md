@@ -4,13 +4,13 @@ El estudiante deberá de familiarizarse con el lenguaje de programación C, su i
 Este módulo se pretende llevar a cabo en 20 horas desde el punto de vista teórico para preparar al estudiante para los siguientes módulos en el track de sistemas embebidos.
 
 # Datos importantes del curso
-**Duración:** 5 semanas
-**Dedicación:** 3 horas por semana
-**Horario:** Lunes 17:30-19:00hrs, Miércoles 17:30-19:00hrs
-**Costo:** Gratuito
-**Modalidad:** Online vía Teams
-* Certificación: IA. Center & SEP
-Hardware: Una computadora con Windows, Linux o Mac.
+* **Duración:** 5 semanas
+* **Dedicación:** 3 horas por semana
+* **Horario:** Lunes 17:30-19:00hrs, Miércoles 17:30-19:00hrs
+* **Costo:** Gratuito
+* **Modalidad:** Online vía Teams
+* **Certificación:** IA. Center & SEP
+* **Hardware:** Una computadora con Windows, Linux o Mac.
 
 
 # Condiciones especiales del curso
