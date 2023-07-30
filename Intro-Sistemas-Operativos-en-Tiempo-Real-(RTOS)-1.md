@@ -4,14 +4,14 @@ El estudiante deberá de familiarizarse con los conceptos generales de un sistem
 Este módulo se pretende llevar a cabo en 40 horas desde el punto de vista teórico y práctico para preparar al estudiante para los módulos finales en el track de sistemas embebidos.
 
 # Datos importantes del curso
-**Fecha de inicio:** TBD
-**Duración:** 5 semanas
-**Dedicación:** 3 horas por semana
-**Horario:** Lunes 17:30-19:00hrs, Miércoles 17:30-19:00hrs
-**Costo:** Gratuito
-**Modalidad:** Online vía Teams
-* Certificación: IA. Center & SEP
-Hardware, favor de revisar la sección de “Pre-requisitos”
+* **Fecha de inicio:** TBD
+* **Duración:** 5 semanas
+* **Dedicación:** 3 horas por semana
+* **Horario:** Lunes 17:30-19:00hrs, Miércoles 17:30-19:00hrs
+* **Costo:** Gratuito
+* **Modalidad:** Online vía Teams
+* **Certificación:** IA. Center & SEP
+* **Hardware:** favor de revisar la sección de “Pre-requisitos”
 
 # Condiciones especiales del curso
 * Contar con la tarjeta de evaluación sugerida
