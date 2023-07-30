@@ -1,10 +1,5 @@
 # Embedded Systems Track
 
-
-Links:
-* [[Herramientas|Tools]]
-
-
 ```mermaid
 %%{ init: { 'flowchart': { 'curve': 'linear' } } }%%
 graph LR
@@ -15,9 +10,9 @@ graph LR
     Tools(<a href='https://github.com/ClaudiaPrieto/embedded-systems-track/wiki/Herramientas-de-desarrollo'> Herramientas <br>de desarrollo </a>)
     uC2(<a href='https://github.com/ClaudiaPrieto/embedded-systems-track/wiki/Microcontroladores-2'> Micros 2 </a>)
     Con1(<a href='https://github.com/ClaudiaPrieto/embedded-systems-track/wiki/Conectividad-I'> Conectividad 1 </a>)
-    RTOS1(<a href='https://github.com/ClaudiaPrieto/embedded-systems-track/wiki/Intro-Sistemas-Operativos-en-Tiempo-Real-(RTOS)-1'> RTOS 1 </a>)
+    RTOS1(<a href='https://github.com/ClaudiaPrieto/embedded-systems-track/wiki/RTOS-1'> RTOS 1 </a>)
     Con2(<a href='https://github.com/ClaudiaPrieto/embedded-systems-track/wiki/Conectividad-II'> Conectividad 2 </a>)
-    RTOS2(<a href='https://github.com/ClaudiaPrieto/embedded-systems-track/wiki/RTOS2'> RTOS 2 </a>)
+    RTOS2(<a href='https://github.com/ClaudiaPrieto/embedded-systems-track/wiki/RTOS-2'> RTOS 2 </a>)
 
     LengC -->uC1
     LengC -->Proc
