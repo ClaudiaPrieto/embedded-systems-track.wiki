@@ -1,9 +1,9 @@
-## Descripción corta
+# Descripción corta
 El estudiante conocerá sobre los tipos de arquitectura e instrucciones que existen actualmente en los microcontroladores, se familiarizará con los distintos periféricos que un microcontrolador puede contener y aprenderá buenas prácticas para desarrollar un proyecto, así como llevar a cabo la programación del microcontrolador.
 
 Este módulo se pretende llevar a cabo en 20 horas desde el punto de vista teórico y práctico para preparar al estudiante para los siguientes módulos en el track de sistemas embebidos.
 
-## Datos importantes del curso
+# Datos importantes del curso
 * **Fecha de inicio:** TBD
 * **Duración:** 4 semanas
 * **Dedicación:** 5 horas por semana
@@ -13,34 +13,34 @@ Este módulo se pretende llevar a cabo en 20 horas desde el punto de vista teór
 * **Certificación:** IA. Center & SEP
 * **Hardware:** tarjeta de desarrollo a utilizar es indispensable. Herramientas como multímetro y analizador lógico se recomiendan. Este hardware se pretende utilizar en módulos posteriores.
 
-## Condiciones especiales del curso
+# Condiciones especiales del curso
 * Contar con la tarjeta de evaluación sugerida y módulos extras dependiendo del componente a utilizar.
 * Cuenta de estudiante de GitHub, gratuita
 * Espressif IDF + Visual Studio Code
 
-## Objetivo del curso
+# Objetivo del curso
 La intención de este curso es dar introducción al uso de microcontroladores para que el participante de este curso pueda tener una base sólida para los siguientes módulos del track de sistemas embebidos.
 
 Los temas principales para desarrollar durante este módulo serán la introducción a la arquitectura de computadoras, incluyendo tipos de arquitecturas, registros e instrucciones; así como la introducción a los proyectos en un ambiente de desarrollo y buenas prácticas.
 
-## Dirigido a 
+# Dirigido a 
 Estudiantes o recién egresados de ingeniería, así como recién egresados de carrera técnica de electrónica, mecatrónica, sistemas computacionales con especialidad en hardware o carreras afines. Personas que quieran practicar los conocimientos adquiridos previamente de programación y electrónica, aplicados específicamente en un sistema embebido.
 
-## Perfil de ingreso
+# Perfil de ingreso
 La persona que desee ingresar debe de tener acceso a un equipo de cómputo, así como acceso de administrador al mismo, así como conexión a internet. Es necesario tener una cuenta de GitHub.
 
 También deben de cumplirse los pre-requisitos listados en secciones posteriores.
 
-## Perfil de egreso
+# Perfil de egreso
 La persona que egrese tendrá un conocimiento básico sobre microcontroladores y podrá utilizar el conocimiento adquirido de manera práctica para realizar aplicaciones con ellos. Todo lo anterior, en preparación al siguiente curso de Microcontroladores 2.
 
-## Prerrequisitos
-### Teóricos
+# Prerrequisitos
+## Teóricos
 Conocimiento básico de electrónica digital.
 Entendimiento de conceptos básicos de microcontroladores.
 Inglés intermedio
 Conocimiento de lenguaje C, intermedio.
-### Hardware e infraestructura:
+## Hardware e infraestructura:
 Se espera que este hardware e infraestructura sea el que se utilice durante toda la serie de módulos del track de sistemas embebidos.
 * Computadora para ejecutar las herramientas de desarrollo (Windows o Linux).
 * Cuenta GitHub
@@ -49,7 +49,7 @@ Se espera que este hardware e infraestructura sea el que se utilice durante toda
 * Multímetro (opcional)
 * Analizador lógico Saleae Logic8 o cualquier otra marca (opcional)
 
-## Reseña del instructor
+# Reseña del instructor
 **Instructor principal:** Abraham González
 
 Ingeniero en electrónica con más de 10 años de especialización en software embebido para sistemas basados en microcontroladores y microprocesadores para diferentes industrias; como son el diseño de equipos de prueba para manufactura, automotriz, aeroespacial, electrónica de consumo y ciber seguridad.
@@ -60,10 +60,10 @@ Certificado en CSSLP (Certified Secure Software Lifecycle Professional) desde 20
 
 **Auxiliar:** MI César Rodríguez Esqueda
 
-## Duración
+# Duración
 20 horas aproximadamente
 
-## Temario
+# Temario
 1. Básicos de arquitectura de computadoras - 5 hrs teoría, 3 hrss de ver un ejemplo práctico
    1. Diferencias entre microcontroladores y microprocesadores 0.5 hrs
    2. Arquitecturas CISC y RISC. 1 hr
