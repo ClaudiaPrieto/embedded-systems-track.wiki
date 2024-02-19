@@ -90,11 +90,6 @@ Generar una actividad donde generen una variable o dato en las secciones .txt y 
 
 Generar ejemplo de cómo ajustar las secciones de ROM y RAM, aplicado para el devkit que se va a utilizar. Ejemplo guiado por instructor, falta definir si es algo que los estudiantes pueden hacer a la par.
 1. Funcion “Main”. 1 hr
-1. Apuntadores. 2hrs
-    1. Variables
-    1. Arreglos
-    1. Strings
-    1. Funciones
 
 Buscar ejemplos dentro de un proyecto del ESP IDF solo para complementar con lo que ya se vio en el módulo de lenguaje C.
 1. Periféricos. 24 hrs.
